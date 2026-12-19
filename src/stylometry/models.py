@@ -35,9 +35,7 @@ class StylometryReport:
             "ai_slop_score": round(self.ai_slop_score, 4),
             "ai_slop_markers": list(self.ai_slop_markers),
             "baseline_divergence": (
-                round(self.baseline_divergence, 4)
-                if self.baseline_divergence is not None
-                else None
+                round(self.baseline_divergence, 4) if self.baseline_divergence is not None else None
             ),
             "authorship_match": self.authorship_match,
         }

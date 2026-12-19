@@ -21,6 +21,7 @@ stylometry --help
 
 ```python
 """Quickstart example for stylometry."""
+
 from stylometry import (
     build_foresight_tree,
     purify_corporate_jargon,

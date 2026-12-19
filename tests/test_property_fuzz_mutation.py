@@ -37,8 +37,7 @@ def test_property_foresight_nodes_grow_with_order() -> None:
 def test_mutation_injecting_ai_slop_raises_slop_score() -> None:
     clean = "We updated the parser to handle empty lines without allocating extra buffers."
     mutated = (
-        clean
-        + " Moreover, it is worth noting this seamless, robust tapestry is a game-changer."
+        clean + " Moreover, it is worth noting this seamless, robust tapestry is a game-changer."
     )
     assert (
         verify_author_stylometry(mutated).ai_slop_score

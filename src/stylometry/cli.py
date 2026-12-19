@@ -46,9 +46,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "stylometry":
         draft = Path(args.draft_file).read_text(encoding="utf-8")
-        baseline = (
-            Path(args.reference).read_text(encoding="utf-8") if args.reference else None
-        )
+        baseline = Path(args.reference).read_text(encoding="utf-8") if args.reference else None
         rep = verify_author_stylometry(
             draft, baseline_text=baseline, max_divergence=args.max_divergence
         )
